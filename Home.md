@@ -1,1 +1,9 @@
-Welcome to the itmat-broker wiki!
+things that are not done yet:
+
+- [] Query functionality!!!
+- [] Fine grain permissions
+- [] Front-end upload field annotations
+- [] Front-end upload data
+- [] Export project-specific data in ukbiobank csv format
+- [] Logging
+- [] Flexible data curation from different study (plugin?) (maybe?)
