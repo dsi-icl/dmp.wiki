@@ -10,3 +10,10 @@ things that are not done yet:
 
 
 - [] subscription ui
+
+--------------------------------------------------------------------
+future goals:
+
+- [] flexible field tree
+- [] college authentication
+- [] analyse and store high-dim data
