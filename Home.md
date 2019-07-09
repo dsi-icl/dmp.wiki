@@ -7,3 +7,6 @@ things that are not done yet:
 - [] Export project-specific data in ukbiobank csv format
 - [] Logging
 - [] Flexible data curation from different study (plugin?) (maybe?)
+
+
+- [] subscription ui
