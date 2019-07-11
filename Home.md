@@ -9,7 +9,9 @@ things that are not done yet:
 - [] Flexible data curation from different study (plugin?) (maybe?)
 - [] testing
 - [] backone version data -> make versions an array and a field as pointer to the position of current version
-
+           db.getCollection("STUDY").aggregate([
+	          { $project: { currentVersion: { $arrayElemAt:  [ "$versionPipeline", "$versionPointer" ] } } }
+           ])
 - [] subscription ui
 
 --------------------------------------------------------------------
