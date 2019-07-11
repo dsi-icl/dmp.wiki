@@ -14,6 +14,7 @@ things that are not done yet:
            ])
 - [] subscription ui
 - [] deleted user should be pulled from project roles
+- [] version = array.length
 
 
 ____________________________________________________________________
