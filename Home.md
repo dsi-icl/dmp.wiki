@@ -13,6 +13,7 @@ things that are not done yet:
 	          { $project: { currentVersion: { $arrayElemAt:  [ "$versionPipeline", "$versionPointer" ] } } }
            ])
 - [] subscription ui
+- [] deleted user should be pulled from project roles
 
 
 ____________________________________________________________________
