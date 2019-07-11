@@ -14,6 +14,12 @@ things that are not done yet:
            ])
 - [] subscription ui
 
+
+____________________________________________________________________
+When uploading new data:
+update study version 
+update project id mapping
+
 --------------------------------------------------------------------
 future goals:
 
