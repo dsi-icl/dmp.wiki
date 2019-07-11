@@ -17,3 +17,4 @@ future goals:
 - [] flexible field tree
 - [] college authentication
 - [] analyse and store high-dim data
+- [] plugins
