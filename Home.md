@@ -8,7 +8,7 @@ things that are not done yet:
 - [] Logging
 - [] Flexible data curation from different study (plugin?) (maybe?)
 - [] testing
-- [] backone version
+- [] backone version data
 
 - [] subscription ui
 
