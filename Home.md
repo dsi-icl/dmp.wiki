@@ -6,7 +6,7 @@ things that are not done yet:
 - [] Front-end upload data
 - [] Export project-specific data in ukbiobank csv format
 - [] Logging
-- [] Flexible data curation from different study (plugin?) (maybe?)
+- [] front end upload images
 - [] testing
 - [] backone version data -> make versions an array and a field as pointer to the position of current version
            db.getCollection("STUDY").aggregate([
@@ -28,3 +28,5 @@ future goals:
 - [] analyse and store high-dim data
 - [] plugins
 - [] incremental upload data
+- [] Flexible data curation from different study (plugin?) (maybe?)
+- [] handling time series 
