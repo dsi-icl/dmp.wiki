@@ -18,3 +18,4 @@ future goals:
 - [] college authentication
 - [] analyse and store high-dim data
 - [] plugins
+- [] incremental upload data
